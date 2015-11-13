@@ -99,9 +99,9 @@ The client's list of connected servers. Contains some not updated properties tha
 
 ```javascript
 {
-    "81384788765712384": { //Channel ID as property
-        "name": "Function & Arg", //Channel name
-        "id": "66192955777486848" //Channel ID
+    "81384788765712384": { //Server ID as property
+        "name": "Function & Arg", //Server name
+        "id": "66192955777486848" //Server ID
         "owner_id": "66186356581208064", //Owner's ID
         "region": "london", //Voice/Creation region
         "icon": null, //Icon hash
@@ -119,8 +119,39 @@ The client's list of connected servers. Contains some not updated properties tha
                 "hoist": false, //Should users with this role appear above other online members
                 "color": 0 //Base16 colors converted to Base10, 0 if no color set.
             },
+            ...
+        },
+        "channels": {
+            "66192955777486848": { //Channel ID as reference
+                "type": "text", //Channel type
+                "topic": "Landing site", //Channel topic
+                "position": 0, //Channel position on the list
+                "permission_overwrites": [ //Permissions overrides
+                    {
+                        "type": "role", //The type, either 'role' or 'member'
+                        "id": "66192955777486848", //The ID
+                        "deny": 0, //Deny values
+                        "allow": 0 //Allow values
+                    }
+                ],
+                "name": "general", //Chanel name
+                "last_message_id": "108588796747997184", //Last channel message ID
+                "id": "66192955777486848" //Channel ID
+            },
+            ...
+        },
+        "members": {
+            "76137916358729728": { //User ID as reference
+                "user": { //Everything else is similar to the bot properties
+                    "username": "Sera32",
+                    "id": "76137916358729728",
+                    "discriminator": "7504",
+                    "avatar": "6d80d8f2ee45ff84ef37487bc9981944"
+                },
+            },
+            ...
         },
     },
-    ....
+    ...
 }
 ```
