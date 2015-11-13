@@ -11,7 +11,7 @@ There is no official API for Discord as of yet, the developers have been kind en
 * ws module
 
 **Optional**:
-* ffmpeg (and added to PATH)
+* ffmpeg/avconv (and added to PATH)
 * node-opus module (required for sending audio streams)
 
 ### Getting Started:
