@@ -1,1 +1,1 @@
-Welcome to the discord.io wiki!
+Where did this page even come from
