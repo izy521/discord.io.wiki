@@ -1,5 +1,5 @@
 # discord.io
-**A library for creating clients for [Discord](https://discordapp.com) using Node.js.**
+**A library to create clients for [Discord](https://discordapp.com) using Node.js.**
 
 ### Warning:
 There is no official API for Discord as of yet, the developers have been kind enough to allow us to reverse engineer their undocumented API for our libs. Things may break suddenly, simply post an issue (or notify me in a channel) and I'll get to it.
