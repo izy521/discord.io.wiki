@@ -8,7 +8,7 @@ There is no official API for Discord as of yet, the developers have been kind en
 
 ### Requirements:
 **Required**:
-* Node.js 0.10.40 or greater
+* Node.js 0.12.x or greater
 * Request module
 * ws module
 
