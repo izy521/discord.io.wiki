@@ -21,9 +21,11 @@ There is no official API for Discord as of yet, the developers have been kind en
 ```javascript
 var DiscordClient = require('discord.io');
 var bot = new DiscordClient({
+    autorun: true,
     email: "",
     password: "",
-    autorun: true
+    //OR
+    token: ""
 });
 
 bot.on('ready', function() {
@@ -39,3 +41,6 @@ bot.on('message', function(user, userID, channelID, message, rawEvent) {
     }
 });
 ```
+
+### Token
+*Token* support has been brought back by request of the Discord Developers. If you provide a `token`, your `email` and `password` will be ignored. If you do not provide a `token`, the lib will log into Discord *once*, attempt to save the token on your file system as `tenc` within your bot's launch directory, encrypt it with your `email` and `password` and proceed to load it the next time you log in. If that fails (you use a different login) the lib will inform you that it was unable to parse `tenc`.
