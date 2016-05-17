@@ -22,9 +22,6 @@ There is no official API for Discord as of yet, the developers have been kind en
 var DiscordClient = require('discord.io');
 var bot = new DiscordClient({
     autorun: true,
-    email: "",
-    password: "",
-    //OR
     token: ""
 });
 
