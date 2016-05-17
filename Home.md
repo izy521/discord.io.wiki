@@ -19,8 +19,8 @@ There is no official API for Discord as of yet, the developers have been kind en
 ### Getting Started:
 `npm install discord.io`
 ```javascript
-var DiscordClient = require('discord.io');
-var bot = new DiscordClient({
+var Discord = require('discord.io');
+var bot = new Discord.Client({
     autorun: true,
     token: ""
 });
