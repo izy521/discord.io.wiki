@@ -1,6 +1,10 @@
 # discord.io
 **A library to create clients for [Discord](https://discordapp.com) using Node.js.**
 
+# Outdated
+
+**This wiki is old and out of date, heavily. Use the documentation link on the Github's front page, please.**
+
 [![forthebadge](http://forthebadge.com/images/badges/ages-12.svg)](http://forthebadge.com)
 
 ### Requirements:
